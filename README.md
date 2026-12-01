@@ -18,6 +18,13 @@ alpha-beta with a transposition table, capture extension, move ordering and
 a material + piece-square evaluation — Python 3.13 standard library only,
 no model calls, no other files.
 
+## Practice results
+
+Local trials against the kit env + scorer (7 practice instances in the kit):
+
+- trial 0: Elo 1218 (1 win, 20 draws, 3 losses), 132 s thinking of 360 s
+- trials 0–2 mean: Elo ~1182
+
 ## Run
 
 ```sh
